@@ -18,7 +18,7 @@ await build({
 })
 for (const [b, { w }] of Object.entries(dados.fotos)) { const f = `${b}-${w[0]}.webp`; await cp(de('public/fotos/' + f), `${s}/fotos/${f}`) }
 await cp(de('public/marca'), s + '/marca', { recursive: true })
-const css = (await readFile(de('src/app/estilo.css'), 'utf8')).replace(/url\('\/fonts\/([^']+)'\)/g, (_, f) => `url('data:font/woff2;base64,@@${f}@@')`)
+const css = ((await readFile(de('src/app/fontes.css'), 'utf8')) + (await readFile(de('src/app/estilo.css'), 'utf8'))).replace(/url\('\/fonts\/([^']+)'\)/g, (_, f) => `url('data:font/woff2;base64,@@${f}@@')`)
 let final = css
 for (const f of await readdir(de('public/fonts'))) final = final.replaceAll(`@@${f}@@`, (await readFile(de('public/fonts/' + f))).toString('base64'))
 await writeFile(s + '/estilo.css', final)

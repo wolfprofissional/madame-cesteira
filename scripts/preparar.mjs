@@ -90,6 +90,7 @@ if (erros.length) {
 await mkdir(path.join(raiz, 'src/data'), { recursive: true })
 await writeFile(path.join(raiz, 'src/data/site.json'), JSON.stringify({
   geradoEm: new Date().toISOString(), loja, home, categorias: categorias.itens, ocasioes: ocasioes.itens,
+  fontesCss: (await readFile(path.join(raiz, 'src/app/fontes.css'), 'utf8')).replace(/\/\*.*?\*\//s, '').trim(),
   adicionais: adicionais.itens, campanhas: campanhas.itens, avaliacoes: avaliacoes.itens,
   produtos: produtos.map(({ fonte, ...p }) => p), fotos,
 }))

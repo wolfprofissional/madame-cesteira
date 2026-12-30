@@ -14,6 +14,8 @@ npm run build      # gera o site final na pasta /out
 ```
 
 ## Publicar
+**GitHub Pages (automático):** cada envio para `main` monta o site e publica em `https://wolfprofissional.github.io/madame-cesteira/`. Em Settings › Pages, a opção *Source* precisa estar em **GitHub Actions**. Nesse endereço o site fica fora do Google; com domínio próprio, isso muda sozinho. O login do painel `/admin/` não funciona no Pages, só na Netlify.
+
 **Com painel (recomendado):** Netlify + GitHub.
 1. Suba esta pasta para um repositório no GitHub.
 2. Na Netlify, crie um site a partir do repositório. Comando: `npm run build`. Pasta: `out`.

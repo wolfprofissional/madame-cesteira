@@ -2,13 +2,16 @@ import type { Metadata } from 'next'
 import { loja } from './catalogo'
 import type { Produto } from './tipos'
 
-export const url = (caminho = '/') => loja.dominio.replace(/\/$/, '') + caminho
+const ENDERECO = (process.env.NEXT_PUBLIC_SITE || loja.dominio).replace(/\/$/, '')
+export const url = (caminho = '/') => ENDERECO + caminho
+/** No endereço provisório do GitHub o site abre normalmente, mas fica fora do Google. */
+export const emTeste = ENDERECO.includes('.github.io')
 
 export function meta(title: string, description: string, caminho: string, imagem = '/og/capa.jpg', extra: Metadata = {}): Metadata {
   return {
-    title, description, alternates: { canonical: caminho },
-    openGraph: { title, description, url: caminho, siteName: loja.nome, locale: 'pt_BR', type: 'website', images: [{ url: imagem }] },
-    twitter: { card: 'summary_large_image', title, description, images: [imagem] },
+    title, description, alternates: { canonical: url(caminho) },
+    openGraph: { title, description, url: url(caminho), siteName: loja.nome, locale: 'pt_BR', type: 'website', images: [{ url: url(imagem) }] },
+    twitter: { card: 'summary_large_image', title, description, images: [url(imagem)] },
     ...extra,
   }
 }

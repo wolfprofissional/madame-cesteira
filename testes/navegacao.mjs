@@ -3,6 +3,7 @@ import { chromium } from 'playwright'
 import assert from 'node:assert/strict'
 
 const base = process.env.BASE || 'http://localhost:4100'
+const raiz = new URL(base).pathname.replace(/\/$/, '')
 const fotos = process.env.FOTOS
 const nav = await chromium.launch({ executablePath: process.env.CHROME || undefined, args: ['--no-sandbox'] })
 const erros = []
@@ -124,7 +125,7 @@ while (fila.length) {
   }))
   assert.ok(d.larg <= 0, `rolagem lateral em ${u}: ${d.larg}`); assert.ok(d.h1 === 1 || /favoritos|sacola|finalizar/.test(u), `h1 em ${u}: ${d.h1}`)
   assert.ok(d.titulo && d.desc, `SEO em ${u}`); assert.equal(d.semAlt + d.semNome + d.semRotulo, 0, `acessibilidade em ${u} ${JSON.stringify(d)}`)
-  fila.push(...d.links)
+  fila.push(...d.links.map((l) => (raiz && l.startsWith(raiz) ? l.slice(raiz.length) || '/' : l)))
 }
 passo(`${vistas.size} páginas sem link quebrado, sem rolagem lateral, com título e descrição`)
 await nav.close()
