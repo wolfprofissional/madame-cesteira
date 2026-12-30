@@ -1,0 +1,45 @@
+{
+  "id": "MC009",
+  "slug": "mimo-ferrero-rocher-e-balao",
+  "nome": "Mimo Ferrero Rocher e Balão",
+  "ordem": 90,
+  "destaque": 4,
+  "categorias": [
+    "chocolates-e-guloseimas",
+    "presentes-de-aniversario"
+  ],
+  "ocasioes": [
+    "aniversario",
+    "conquistas",
+    "surpresa",
+    "agradecimento"
+  ],
+  "preco": 89.9,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Uma caixa de Ferrero Rocher, um balão metalizado e um laço: o gesto certo para uma surpresa rápida.",
+  "descricao": "",
+  "itens": [
+    "Caixa do chocolate Ferrero Rocher",
+    "Balão metalizado",
+    "Laço decorativo"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/mimo-ferrero-1.jpg",
+      "alt": "Caixa de Ferrero Rocher com balão estrela dourado e laço de renda"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/chocolates-guloseimas/mimo-ferrero-rocher-e-balao-metaliza-ermt"
+}

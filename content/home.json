@@ -1,0 +1,40 @@
+{
+  "heroTitulo": "Transforme sentimentos em presentes inesquecíveis.",
+  "heroSubtitulo": "Cestas e presentes cuidadosamente preparados para surpreender quem faz a sua vida especial.",
+  "heroFoto": "/fotos/alguem-especial-1.jpg",
+  "heroProduto": "box-alguem-especial",
+  "emocaoTitulo": "Existem sentimentos que merecem mais do que palavras.",
+  "emocaoTexto": "Surpreenda com um presente preparado para tornar momentos especiais ainda mais memoráveis.",
+  "emocaoFoto": "/fotos/com-carinho-1.jpg",
+  "sobreTitulo": "Presentes afetivos, preparados em Belém.",
+  "sobreTexto": [
+    "A Madame Cesteira prepara cestas, bandejas e mimos para quem quer estar presente, mesmo quando não pode entregar em mãos.",
+    "Cada composição combina o que se come com o que fica: a louça, a bandeja de madeira, o lenço, a flor. O laço e o cartão vêm por último, com a mensagem que você escrever."
+  ],
+  "sobreFotos": [
+    "/fotos/delicada-1.jpg",
+    "/fotos/bag-requinte-2.jpg"
+  ],
+  "instagram": [
+    {
+      "foto": "/fotos/instagram-1.jpg",
+      "alt": "Cesta de vime com bolo, café, frios e caneca amarela com flores secas"
+    },
+    {
+      "foto": "/fotos/coracoes-vazados-2.jpg",
+      "alt": "Caneca Love com rosas e bandeja de café da manhã"
+    },
+    {
+      "foto": "/fotos/instagram-2.jpg",
+      "alt": "Balde com cervejas, petiscos e balão estrela vermelho"
+    },
+    {
+      "foto": "/fotos/bolsa-elegancia-1.jpg",
+      "alt": "Bolsa de palha com lenço de cetim e flores"
+    },
+    {
+      "foto": "/fotos/coracao-nutella-1.jpg",
+      "alt": "Bandeja coração embalada em celofane com laço dourado"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "MC013",
+  "slug": "cesta-envelope-verde-heineken",
+  "nome": "Cesta Envelope Verde com Heineken",
+  "ordem": 130,
+  "destaque": 0,
+  "categorias": [
+    "drinks-e-petiscos"
+  ],
+  "ocasioes": [
+    "aniversario",
+    "conquistas"
+  ],
+  "preco": 184,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Duas long necks, Ferrero Rocher e pistache em uma cesta em formato de envelope.",
+  "descricao": "",
+  "itens": [
+    "Cesta Envelope Verde",
+    "2 long necks Heineken",
+    "Caixa de chocolate Ferrero Rocher com 8 unidades",
+    "Pacote de pistache"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/envelope-verde-1.jpg",
+      "alt": "Cesta envelope verde com duas Heineken, pistache e laço vermelho e dourado"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/cesta-envelope-verde-com-heineken-i4u5"
+}

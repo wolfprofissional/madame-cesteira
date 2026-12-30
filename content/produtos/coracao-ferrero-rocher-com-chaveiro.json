@@ -1,0 +1,43 @@
+{
+  "id": "MC011",
+  "slug": "coracao-ferrero-rocher-com-chaveiro",
+  "nome": "Coração Ferrero Rocher com Chaveiro",
+  "ordem": 110,
+  "destaque": 7,
+  "categorias": [
+    "chocolates-e-guloseimas",
+    "presentes-romanticos"
+  ],
+  "ocasioes": [
+    "amor",
+    "surpresa"
+  ],
+  "preco": 149,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Onze Ferrero Rocher em uma bandeja de coração, com chaveiro de pelúcia no centro.",
+  "descricao": "",
+  "itens": [
+    "Bandeja coração P em MDF",
+    "11 bombons Ferrero Rocher",
+    "Mini chaveiro de pelúcia coração"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/coracao-ferrero-1.jpg",
+      "alt": "Bandeja de coração com onze Ferrero Rocher e chaveiro Te Amo"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/chocolates-guloseimas/coracao-mult-ferrero-rocher-chaveiro-tvp0"
+}

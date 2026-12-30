@@ -1,0 +1,20 @@
+{
+  "itens": [
+    {
+      "id": "balao-dourado-gg",
+      "nome": "Balão metalizado dourado GG",
+      "grupo": "Balões",
+      "preco": 18.9,
+      "ativo": true,
+      "escolhaUnica": true
+    },
+    {
+      "id": "balao-vermelho-gg",
+      "nome": "Balão metalizado vermelho GG",
+      "grupo": "Balões",
+      "preco": 18.9,
+      "ativo": true,
+      "escolhaUnica": true
+    }
+  ]
+}

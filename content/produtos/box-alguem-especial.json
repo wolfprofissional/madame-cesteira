@@ -1,0 +1,51 @@
+{
+  "id": "MC014",
+  "slug": "box-alguem-especial",
+  "nome": "Box Alguém Especial",
+  "ordem": 140,
+  "destaque": 6,
+  "categorias": [
+    "drinks-e-petiscos"
+  ],
+  "ocasioes": [
+    "amor",
+    "agradecimento",
+    "conquistas",
+    "corporativo",
+    "surpresa"
+  ],
+  "preco": 229.9,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Cachepô de pinus com mini Chandon, flores, chocolate e mix de castanhas.",
+  "descricao": "",
+  "itens": [
+    "Cachepô em madeira Pinus",
+    "Arranjo de flores permanentes",
+    "Espumante Chandon 187ml com canudo dourado",
+    "Barra de chocolate Alpino",
+    "Caixa de acrílico com mix de castanhas"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/alguem-especial-1.jpg",
+      "alt": "Cachepô de pinus com mini Chandon, rosas, castanhas e laço branco e bronze"
+    },
+    {
+      "arquivo": "/fotos/alguem-especial-2.jpg",
+      "alt": "Detalhe do cachepô com Chandon, chocolate Para alguém muito especial e flores"
+    }
+  ],
+  "embalagem": "Acompanha cartão presente com a sua mensagem.",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/box-alguem-especial-v6un"
+}

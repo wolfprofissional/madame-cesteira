@@ -1,0 +1,64 @@
+{
+  "id": "MC002",
+  "slug": "cafe-da-manha-coracoes-vazados",
+  "nome": "Café da Manhã Corações Vazados",
+  "ordem": 20,
+  "destaque": 2,
+  "categorias": [
+    "cafe-da-manha-tarde",
+    "presentes-romanticos",
+    "presentes-de-aniversario"
+  ],
+  "ocasioes": [
+    "amor",
+    "aniversario",
+    "surpresa"
+  ],
+  "preco": 279,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Bandeja de pinus com corações vazados, caneca Love com arranjo de flores e uma mesa inteira de delícias.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de madeira pinus com corações vazados",
+    "Caneca de porcelana Love e arranjo de flores permanentes",
+    "Pote de vidro com biscoitos",
+    "Suco de caixinha",
+    "Ice Tea Leão",
+    "Kit Kat",
+    "Pães bisnaguinha",
+    "Sachês de café solúvel",
+    "Waffle",
+    "Mini Fini",
+    "Ferrero Rocher na caixeta em flor",
+    "Mini pote de geleia importada 28g",
+    "Club Social",
+    "Sucrilhos",
+    "Pote de cream cheese Danubio 18g"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/coracoes-vazados-1.jpg",
+      "alt": "Bandeja com corações vazados, caneca vermelha com rosas, waffle e chocolates"
+    },
+    {
+      "arquivo": "/fotos/coracoes-vazados-2.jpg",
+      "alt": "Caneca Love com rosas vermelhas ao lado da bandeja de café da manhã"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "Na falta de um dos itens, haverá substituição por outro similar, de igual ou maior valor e qualidade, sem acréscimo para o cliente.",
+  "cartao": true,
+  "adicionais": [
+    "balao-dourado-gg",
+    "balao-vermelho-gg"
+  ],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/cafe-da-manha-tarde/cafe-da-manhatarde-coracoes-vazados"
+}

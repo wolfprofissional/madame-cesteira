@@ -1,0 +1,51 @@
+{
+  "id": "MC005",
+  "slug": "bolsa-elegancia",
+  "nome": "Bolsa Elegância",
+  "ordem": 50,
+  "destaque": 0,
+  "categorias": [
+    "cafe-da-manha-tarde",
+    "presentes-premium"
+  ],
+  "ocasioes": [
+    "agradecimento",
+    "aniversario",
+    "conquistas"
+  ],
+  "preco": 324,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Bolsa em palha taboa com arranjo de flores, croissant, chocolates e um lenço de cetim de brinde.",
+  "descricao": "",
+  "itens": [
+    "Bolsa em palha Taboa",
+    "Arranjo de flores permanentes",
+    "Croissant",
+    "Caixa de Ferrero Rocher com 4 unidades",
+    "Duo de biscoito de castanha",
+    "Mini geleia",
+    "Sachê de cappuccino",
+    "Waffle",
+    "Barra de chocolate Alpino",
+    "Brinde: lenço de cetim 90x90cm"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/bolsa-elegancia-1.jpg",
+      "alt": "Bolsa de palha com lenço de cetim, flores, waffle e Ferrero Rocher"
+    }
+  ],
+  "embalagem": "Acompanha cartão presente com a sua mensagem.",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/cafe-da-manha-tarde/bolsa-elegancia-rk0s"
+}

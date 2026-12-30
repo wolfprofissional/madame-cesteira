@@ -1,0 +1,11 @@
+{
+  "itens": [
+    {
+      "slug": "natal",
+      "nome": "Especial de Natal",
+      "inicio": "2026-11-01",
+      "fim": "2026-12-25",
+      "ativo": true
+    }
+  ]
+}

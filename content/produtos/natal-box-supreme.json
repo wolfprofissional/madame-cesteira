@@ -1,0 +1,50 @@
+{
+  "id": "MC023",
+  "slug": "natal-box-supreme",
+  "nome": "Box Supreme",
+  "ordem": 230,
+  "destaque": 0,
+  "categorias": [
+    "datas-comemorativas"
+  ],
+  "ocasioes": [
+    "datas"
+  ],
+  "preco": 349,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Caixa verde com panetone, suco de uva, nozes, guirlanda de crochê e bomboniere.",
+  "descricao": "",
+  "itens": [
+    "Caixa cartonada verde 24x15x11cm",
+    "Panetone embalado",
+    "Caneca do Papai Noel",
+    "Suco de uva verde",
+    "Sachê de café Drip Coffee",
+    "Esfera de metal com nozes",
+    "Guirlanda de crochê",
+    "Queijinho palito",
+    "Waffle",
+    "Geleia blister",
+    "Bomboniere com biscoitos de castanha de Papai Noel",
+    "Cartão presente"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/natal-supreme-1.jpg",
+      "alt": "Caixa verde com panetone, guirlanda de crochê e bomboniere"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "natal",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/especial-natal-2026/cesta-05-box-supreme"
+}

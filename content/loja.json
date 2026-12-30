@@ -1,0 +1,46 @@
+{
+  "nome": "Madame Cesteira",
+  "assinatura": "Presentes Afetivos",
+  "dominio": "https://www.madamecesteira.com.br",
+  "whatsapp": {
+    "numero": "5591988580808",
+    "confirmado": false
+  },
+  "instagram": "madame.cesteira",
+  "facebook": "https://www.facebook.com/madame.cesteira",
+  "cidade": "Belém",
+  "uf": "PA",
+  "endereco": {
+    "exibir": false,
+    "logradouro": "",
+    "cep": ""
+  },
+  "barra": [
+    "Entregas em Belém",
+    "Atendimento todos os dias, das 7h às 21h"
+  ],
+  "horario": {
+    "texto": "Todos os dias, das 7h às 21h",
+    "abre": "07:00",
+    "fecha": "21:00"
+  },
+  "entrega": {
+    "resumo": "Entregamos em Belém. O frete é calculado pelo bairro e confirmado no WhatsApp.",
+    "periodos": [
+      "Manhã",
+      "Tarde",
+      "Noite"
+    ],
+    "aviso": "Data e período são uma preferência. A entrega só está garantida depois da confirmação no atendimento."
+  },
+  "pagamento": "Pix ou cartão de crédito em até 12x, combinado direto no WhatsApp.",
+  "rastreamento": {
+    "gtm": "",
+    "ga4": "",
+    "metaPixel": "",
+    "googleAds": ""
+  },
+  "cnpj": "",
+  "razaoSocial": "",
+  "email": ""
+}

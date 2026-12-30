@@ -1,0 +1,48 @@
+{
+  "id": "MC024",
+  "slug": "natal-box-celebrar",
+  "nome": "Box Celebrar",
+  "ordem": 240,
+  "destaque": 0,
+  "categorias": [
+    "datas-comemorativas"
+  ],
+  "ocasioes": [
+    "datas"
+  ],
+  "preco": 387,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Vinho chileno, taça, petisqueira, brownie e geleia St. Dalfour em bandeja ripada.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de madeira Pinus ripada alta 30x20x15cm",
+    "Vinho importado chileno Metropolitano",
+    "Taça para vinho",
+    "Petisqueira com amendoins diversos",
+    "Brownie na marmita",
+    "Mini lata de batata Pringles",
+    "Ferrero Rocher na caixeta em flor",
+    "Pote com beijo de moça decorado",
+    "Geleia importada St. Dalfour",
+    "Cartão presente"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/natal-celebrar-1.jpg",
+      "alt": "Bandeja ripada com vinho, taça, petisqueira, Pringles e laço verde"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "natal",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/especial-natal-2026/cesta-06-box-celebrar"
+}

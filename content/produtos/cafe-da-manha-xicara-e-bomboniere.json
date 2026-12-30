@@ -1,0 +1,55 @@
+{
+  "id": "MC006",
+  "slug": "cafe-da-manha-xicara-e-bomboniere",
+  "nome": "Café da Manhã Xícara e Bomboniere",
+  "ordem": 60,
+  "destaque": 0,
+  "categorias": [
+    "cafe-da-manha-tarde",
+    "presentes-premium"
+  ],
+  "ocasioes": [
+    "aniversario",
+    "agradecimento",
+    "conquistas"
+  ],
+  "preco": 339,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Xícara verde ondulada com flores, bomboniere premium com cookies, uvas e geleia importada.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de madeira Pinus com bordas onduladas",
+    "Xícara ondulada verde e arranjo de flores permanentes",
+    "Bomboniere premium com biscoitos cookies",
+    "Pão de mel Bauducco",
+    "Porção de uvas",
+    "Barra de chocolate Talento com castanha-do-pará",
+    "Drip Coffee",
+    "Geleia importada St. Dalfour",
+    "Cream cheese Danubio",
+    "Waffle",
+    "Água de coco",
+    "Biscoitos salgados",
+    "Sachê de chá",
+    "Garrafa de Neston"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/xicara-bomboniere-1.jpg",
+      "alt": "Bandeja com xícara verde, uvas, croissant, bomboniere e laço rosa e verde"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/cafe-da-manha-tarde/cafe-da-manha-xicara-e-bomboniere"
+}

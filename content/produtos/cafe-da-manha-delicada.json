@@ -1,0 +1,51 @@
+{
+  "id": "MC007",
+  "slug": "cafe-da-manha-delicada",
+  "nome": "Café da Manhã Delicada",
+  "ordem": 70,
+  "destaque": 8,
+  "categorias": [
+    "cafe-da-manha-tarde",
+    "presentes-de-aniversario"
+  ],
+  "ocasioes": [
+    "agradecimento",
+    "aniversario",
+    "surpresa"
+  ],
+  "preco": 198,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Um vasinho de kalanchoe, suco de maçã, cookies e Ferrero Rocher em bandeja com alças de couro.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de madeira Pinus 21x21 com alças em couro",
+    "Suco de maçã 100% suco",
+    "Fatias de pão de forma",
+    "Sachê de Drip Coffee",
+    "2 chocolates Ferrero Rocher na caixeta em flor",
+    "Potes de acrílico com cookies e com beijo de moça",
+    "Cream cheese Danubio 18g",
+    "Geleia importada 28g",
+    "Pote de flor plantada Kalanchoe",
+    "Mini balão metalizado"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/delicada-1.jpg",
+      "alt": "Bandeja com kalanchoe amarelo, suco de maçã, cookies e balão dourado"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "Na falta de um dos itens, haverá substituição por outro similar, de igual ou maior valor e qualidade, sem acréscimo para o cliente.",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/cafe-da-manha-tarde/cafe-da-manha-tarde-delicada"
+}

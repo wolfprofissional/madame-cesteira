@@ -1,0 +1,144 @@
+# Painel de gestão (Decap CMS). Quem entra precisa de acesso ao repositório no GitHub.
+# Cada "Publicar" grava o arquivo em /content, e a hospedagem reconstrói o site sozinha.
+backend:
+  name: github
+  repo: wolfprofissional/madame-cesteira
+  branch: main
+local_backend: true                    # permite usar em localhost com: npx decap-server
+locale: pt
+media_folder: fotos
+public_folder: /fotos
+site_url: https://www.madamecesteira.com.br
+slug: { encoding: ascii, clean_accents: true }
+
+collections:
+  - name: produtos
+    label: Produtos
+    label_singular: Produto
+    folder: content/produtos
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: nome
+    editor: { preview: false }
+    slug: "{{fields.slug}}"
+    summary: "{{nome}} | R$ {{preco}}"
+    sortable_fields: [nome, preco, ordem]
+    view_filters:
+      - { label: Inativos, field: ativo, pattern: false }
+      - { label: Indisponíveis, field: disponivel, pattern: false }
+    fields:
+      - { name: id, label: Código, widget: string, hint: "Único. Ex.: MC025" }
+      - { name: slug, label: Endereço da página, widget: string, pattern: ['^[a-z0-9-]+$', "Só letras minúsculas sem acento, números e hífen"], hint: "Ex.: cesta-dia-das-maes. Não mude depois de publicar." }
+      - { name: nome, label: Nome, widget: string }
+      - { name: preco, label: Preço (R$), widget: number, value_type: float, min: 0.01, step: 0.01 }
+      - { name: ativo, label: Aparece no site, widget: boolean, default: true, required: false }
+      - { name: disponivel, label: Disponível para pedido, widget: boolean, default: true, required: false }
+      - { name: destaque, label: Posição na vitrine da home, widget: number, value_type: int, default: 0, min: 0, hint: "0 = fora da vitrine. 1 = foto grande." }
+      - { name: ordem, label: Ordem no catálogo, widget: number, value_type: int, default: 500 }
+      - { name: categorias, label: Categorias (a primeira é a principal), widget: select, multiple: true, min: 1, options: &cat [
+          { label: Café da manhã e da tarde, value: cafe-da-manha-tarde }, { label: Chocolates e guloseimas, value: chocolates-e-guloseimas },
+          { label: Drinks e petiscos, value: drinks-e-petiscos }, { label: Presentes românticos, value: presentes-romanticos },
+          { label: Presentes de aniversário, value: presentes-de-aniversario }, { label: Presentes premium, value: presentes-premium },
+          { label: Datas comemorativas, value: datas-comemorativas }] }
+      - { name: ocasioes, label: Ocasiões, widget: select, multiple: true, options: [
+          { label: Aniversário, value: aniversario }, { label: Amor e romance, value: amor }, { label: Agradecimento, value: agradecimento },
+          { label: Surpresa especial, value: surpresa }, { label: Conquistas, value: conquistas }, { label: Corporativo, value: corporativo }, { label: Datas comemorativas, value: datas }] }
+      - { name: descricaoCurta, label: Descrição curta, widget: text }
+      - { name: descricao, label: Descrição completa, widget: text, required: false, default: "" }
+      - { name: itens, label: O que vem na cesta, widget: list, field: { name: item, label: Item, widget: string } }
+      - name: fotos
+        label: Fotos (a primeira é a capa)
+        widget: list
+        min: 1
+        fields:
+          - { name: arquivo, label: Foto, widget: image }
+          - { name: alt, label: Descrição da foto para quem não enxerga, widget: string }
+      - { name: embalagem, label: Embalagem, widget: string, required: false, default: "" }
+      - { name: observacao, label: Observação, widget: text, required: false, default: "" }
+      - { name: cartao, label: Acompanha cartão, widget: boolean, default: true, required: false }
+      - { name: adicionais, label: Adicionais permitidos, widget: relation, collection: configuracoes, file: adicionais, multiple: true, required: false, value_field: "itens.*.id", display_fields: ["itens.*.nome"], search_fields: ["itens.*.nome"], default: [] }
+      - { name: bebidaAlcoolica, label: Contém bebida alcoólica, widget: boolean, default: false, required: false }
+      - { name: campanha, label: Campanha sazonal, widget: relation, collection: configuracoes, file: campanhas, required: false, value_field: "itens.*.slug", display_fields: ["itens.*.nome"], search_fields: ["itens.*.nome"], default: "", hint: "Preencha só em produtos de época." }
+      - { name: entrega, label: Condição especial de entrega, widget: string, required: false, default: "" }
+      - name: seo
+        label: Google
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { name: titulo, label: Título, widget: string, required: false, default: "" }
+          - { name: descricao, label: Descrição, widget: text, required: false, default: "" }
+      - { name: fonte, label: Origem do cadastro, widget: hidden, required: false, default: "" }
+
+  - name: configuracoes
+    label: Configurações
+    editor: { preview: false }
+    files:
+      - name: loja
+        label: WhatsApp, entrega e rastreamento
+        file: content/loja.json
+        fields:
+          - { name: nome, label: Nome, widget: string }
+          - { name: assinatura, label: Assinatura, widget: string }
+          - { name: dominio, label: Endereço do site, widget: string }
+          - { name: whatsapp, label: WhatsApp, widget: object, fields: [
+              { name: numero, label: "Número com 55 e DDD, só dígitos", widget: string, pattern: ['^55\d{10,11}$', "Ex.: 5591999999999"] },
+              { name: confirmado, label: Número confirmado pela empresa, widget: boolean, required: false }] }
+          - { name: instagram, label: Instagram (sem @), widget: string }
+          - { name: facebook, label: Facebook, widget: string, required: false }
+          - { name: cidade, label: Cidade, widget: string }
+          - { name: uf, label: UF, widget: string }
+          - { name: endereco, label: Endereço, widget: object, collapsed: true, fields: [
+              { name: exibir, label: Mostrar no Google, widget: boolean, required: false }, { name: logradouro, label: Rua e número, widget: string, required: false }, { name: cep, label: CEP, widget: string, required: false }] }
+          - { name: barra, label: Frases da barra superior, widget: list, max: 2 }
+          - { name: horario, label: Horário, widget: object, fields: [{ name: texto, label: Texto, widget: string }, { name: abre, label: Abre, widget: string }, { name: fecha, label: Fecha, widget: string }] }
+          - { name: entrega, label: Entrega, widget: object, fields: [{ name: resumo, label: Resumo, widget: text }, { name: periodos, label: Períodos, widget: list }, { name: aviso, label: Aviso, widget: text }] }
+          - { name: pagamento, label: Pagamento, widget: string }
+          - { name: rastreamento, label: Rastreamento, widget: object, collapsed: true, fields: [
+              { name: gtm, label: Google Tag Manager (GTM-...), widget: string, required: false }, { name: ga4, label: Google Analytics 4 (G-...), widget: string, required: false },
+              { name: metaPixel, label: Meta Pixel, widget: string, required: false }, { name: googleAds, label: Google Ads (AW-...), widget: string, required: false }] }
+          - { name: cnpj, label: CNPJ, widget: string, required: false }
+          - { name: razaoSocial, label: Razão social, widget: string, required: false }
+          - { name: email, label: E-mail, widget: string, required: false }
+      - name: home
+        label: Banner e textos da home
+        file: content/home.json
+        fields:
+          - { name: heroTitulo, label: Título do banner, widget: string }
+          - { name: heroSubtitulo, label: Subtítulo, widget: text }
+          - { name: heroFoto, label: Foto do banner, widget: image }
+          - { name: heroProduto, label: Produto do banner, widget: relation, collection: produtos, value_field: slug, display_fields: [nome], search_fields: [nome] }
+          - { name: emocaoTitulo, label: Título do banner emocional, widget: string }
+          - { name: emocaoTexto, label: Texto, widget: text }
+          - { name: emocaoFoto, label: Foto, widget: image }
+          - { name: sobreTitulo, label: Título da seção Sobre, widget: string }
+          - { name: sobreTexto, label: Parágrafos, widget: list, field: { name: p, label: Parágrafo, widget: text } }
+          - { name: sobreFotos, label: Duas fotos, widget: list, min: 2, max: 2, field: { name: f, label: Foto, widget: image } }
+          - { name: instagram, label: Galeria do Instagram, widget: list, fields: [{ name: foto, label: Foto, widget: image }, { name: alt, label: Descrição, widget: string }] }
+      - name: categorias
+        label: Categorias
+        file: content/categorias.json
+        fields:
+          - { name: itens, label: Categorias, widget: list, summary: "{{fields.nome}}", fields: [{ name: slug, label: Endereço, widget: string }, { name: nome, label: Nome, widget: string }, { name: descricao, label: Descrição, widget: text }, { name: foto, label: Foto, widget: image }, { name: ativo, label: Ativa, widget: boolean, default: true, required: false }] }
+      - name: ocasioes
+        label: Ocasiões
+        file: content/ocasioes.json
+        fields:
+          - { name: itens, label: Ocasiões, widget: list, summary: "{{fields.nome}}", fields: [{ name: slug, label: Endereço, widget: string }, { name: nome, label: Nome, widget: string }, { name: frase, label: Frase, widget: string }] }
+      - name: adicionais
+        label: Adicionais
+        file: content/adicionais.json
+        fields:
+          - { name: itens, label: Adicionais, widget: list, summary: "{{fields.nome}}", fields: [{ name: id, label: Código, widget: string }, { name: nome, label: Nome, widget: string }, { name: grupo, label: "Grupo (Balões, Flores, Pelúcias, Chocolates...)", widget: string }, { name: preco, label: Preço, widget: number, value_type: float, step: 0.01, min: 0.01 }, { name: ativo, label: Ativo, widget: boolean, default: true, required: false }, { name: escolhaUnica, label: Só um por grupo, widget: boolean, default: false, required: false }] }
+      - name: campanhas
+        label: Campanhas sazonais
+        file: content/campanhas.json
+        fields:
+          - { name: itens, label: Campanhas, widget: list, summary: "{{fields.nome}}", fields: [{ name: slug, label: Código, widget: string }, { name: nome, label: Nome, widget: string }, { name: inicio, label: "Início (AAAA-MM-DD)", widget: string }, { name: fim, label: "Fim (AAAA-MM-DD)", widget: string }, { name: ativo, label: Ativa, widget: boolean, default: true, required: false }] }
+      - name: avaliacoes
+        label: Avaliações reais
+        file: content/avaliacoes.json
+        fields:
+          - { name: itens, label: "Avaliações (a seção aparece quando houver pelo menos uma)", widget: list, required: false, summary: "{{fields.nome}}", fields: [{ name: nome, label: Nome, widget: string }, { name: texto, label: Texto, widget: text }, { name: origem, label: "Origem (WhatsApp, Google...)", widget: string }, { name: data, label: Data, widget: string }] }

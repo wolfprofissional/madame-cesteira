@@ -1,0 +1,52 @@
+{
+  "id": "MC018",
+  "slug": "bandeja-de-vinho-com-petisqueira",
+  "nome": "Bandeja de Vinho com Petisqueira",
+  "ordem": 180,
+  "destaque": 0,
+  "categorias": [
+    "drinks-e-petiscos",
+    "presentes-premium"
+  ],
+  "ocasioes": [
+    "amor",
+    "conquistas",
+    "corporativo",
+    "agradecimento"
+  ],
+  "preco": 329,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Cabernet Sauvignon, taça, petisqueira de castanhas e pistache, Suflair e Ferrero Rocher.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de pinus",
+    "Vinho Reservado Cabernet Sauvignon",
+    "Taça de vinho",
+    "Barra de chocolate Suflair",
+    "4 Ferrero Rocher",
+    "Petisqueira com amendoim tipo japonês, pistache e mix de castanhas"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/vinho-petisqueira-1.jpg",
+      "alt": "Bandeja com vinho Cabernet, petisqueira de castanhas e Suflair no jardim"
+    },
+    {
+      "arquivo": "/fotos/vinho-petisqueira-2.jpg",
+      "alt": "Bandeja com vinho, taça com laço vermelho, petisqueira e Ferrero Rocher"
+    }
+  ],
+  "embalagem": "Embalada com celofane, laço de fita de cetim e tag Madame Cesteira. Acompanha cartão presente com a sua mensagem.",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/bandeja-vinho-com-petisqueira"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "MC020",
+  "slug": "bandeja-vinho-chileno",
+  "nome": "Bandeja Vinho Chileno",
+  "ordem": 200,
+  "destaque": 1,
+  "categorias": [
+    "drinks-e-petiscos",
+    "presentes-premium"
+  ],
+  "ocasioes": [
+    "amor",
+    "conquistas",
+    "corporativo",
+    "agradecimento"
+  ],
+  "preco": 294,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Tinto chileno Doña Dominga, taça e três cubos de amendoins em bandeja ripada com laço.",
+  "descricao": "",
+  "itens": [
+    "Bandeja em madeira Pinus ripada",
+    "Vinho tinto importado chileno Doña Dominga",
+    "Chocolate Ferrero Rocher na caixeta em flor",
+    "Cubo de acrílico com amendoim torrado salgado",
+    "Cubo de acrílico com amendoim japonês pimenta vermelha",
+    "Cubo de acrílico com amendoim japonês cebola e salsa",
+    "Taça de vinho tinto"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/vinho-chileno-1.jpg",
+      "alt": "Bandeja com vinho Doña Dominga, taça, amendoins e laço preto e dourado"
+    },
+    {
+      "arquivo": "/fotos/vinho-chileno-2.jpg",
+      "alt": "Bandeja de vinho chileno vista de frente com laço preto e dourado"
+    }
+  ],
+  "embalagem": "Embalada com celofane, laço de fita de cetim e tag Madame Cesteira.",
+  "observacao": "Na falta de um dos itens, haverá substituição por outro similar, de igual ou maior valor e qualidade, sem acréscimo para o cliente.",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/bandeja-vinho-chileno-2bpj"
+}

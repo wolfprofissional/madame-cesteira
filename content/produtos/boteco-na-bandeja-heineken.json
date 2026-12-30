@@ -1,0 +1,53 @@
+{
+  "id": "MC017",
+  "slug": "boteco-na-bandeja-heineken",
+  "nome": "Boteco na Bandeja Heineken",
+  "ordem": 170,
+  "destaque": 0,
+  "categorias": [
+    "drinks-e-petiscos"
+  ],
+  "ocasioes": [
+    "aniversario",
+    "conquistas"
+  ],
+  "preco": 257,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Long necks, caneca de chopp, castanhas, azeitonas e chocolate em bandeja com alças de couro.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de pinus com alças em couro",
+    "2 long necks Heineken",
+    "Caneca de chopp",
+    "3 pacotes de amendoins e castanhas diversas",
+    "Vidro de azeitonas verdes Malagueña 200g",
+    "2 Bis Xtra"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/boteco-1.jpg",
+      "alt": "Bandeja com Heineken, caneca de chopp, castanhas, azeitonas e Bis"
+    },
+    {
+      "arquivo": "/fotos/boteco-2.jpg",
+      "alt": "Bandeja boteco embalada em celofane com laço verde e tag Madame Cesteira"
+    },
+    {
+      "arquivo": "/fotos/boteco-3.jpg",
+      "alt": "Bandeja boteco com duas Heineken em primeiro plano sobre juta"
+    }
+  ],
+  "embalagem": "Embalada com celofane, laço de fita de cetim e tag Madame Cesteira. Acompanha cartão presente com a sua mensagem.",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/boteco-na-bandeja-heineken-q9fm"
+}

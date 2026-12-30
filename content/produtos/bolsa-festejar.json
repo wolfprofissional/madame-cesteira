@@ -1,0 +1,48 @@
+{
+  "id": "MC015",
+  "slug": "bolsa-festejar",
+  "nome": "Bolsa Festejar",
+  "ordem": 150,
+  "destaque": 3,
+  "categorias": [
+    "drinks-e-petiscos",
+    "presentes-de-aniversario",
+    "presentes-premium"
+  ],
+  "ocasioes": [
+    "conquistas",
+    "aniversario",
+    "agradecimento"
+  ],
+  "preco": 324,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Espumante moscatel rosé, bombons e amendoins em bolsa de palha com lenço de cetim de brinde.",
+  "descricao": "",
+  "itens": [
+    "Bolsa em palha Taboa",
+    "Laço e arranjo de flores desidratadas",
+    "Espumante San Martin Moscatel Rosé",
+    "Caixa de bombom Montevérgine",
+    "Pote de vidro com amendoim japonês",
+    "Brinde: lenço de cetim 90x90cm"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/bolsa-festejar-1.jpg",
+      "alt": "Bolsa de palha com espumante rosé, flores, laço pink e lenço de cetim"
+    }
+  ],
+  "embalagem": "Acompanha cartão presente com a sua mensagem.",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/bolsa-festejar-sqq8"
+}

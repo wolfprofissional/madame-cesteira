@@ -1,0 +1,53 @@
+{
+  "itens": [
+    {
+      "slug": "cafe-da-manha-tarde",
+      "nome": "Café da manhã e da tarde",
+      "descricao": "Bandejas montadas com pães, bebidas, chocolates e louças que ficam de lembrança.",
+      "foto": "/fotos/xicara-bomboniere-1.jpg",
+      "ativo": true
+    },
+    {
+      "slug": "chocolates-e-guloseimas",
+      "nome": "Chocolates e guloseimas",
+      "descricao": "Ferrero Rocher, bombons e mini chocolates em corações, cachepôs e mimos com balão.",
+      "foto": "/fotos/coracao-ferrero-1.jpg",
+      "ativo": true
+    },
+    {
+      "slug": "drinks-e-petiscos",
+      "nome": "Drinks e petiscos",
+      "descricao": "Vinhos, espumantes e cervejas com castanhas, chocolates e taça para brindar.",
+      "foto": "/fotos/vinho-petisqueira-1.jpg",
+      "ativo": true
+    },
+    {
+      "slug": "presentes-romanticos",
+      "nome": "Presentes românticos",
+      "descricao": "Corações, rosas e chocolates para declarar amor sem economizar no gesto.",
+      "foto": "/fotos/coracoes-vazados-2.jpg",
+      "ativo": true
+    },
+    {
+      "slug": "presentes-de-aniversario",
+      "nome": "Presentes de aniversário",
+      "descricao": "Balões, doces e brindes para quem merece ser celebrado logo cedo.",
+      "foto": "/fotos/cachepo-espumante-1.jpg",
+      "ativo": true
+    },
+    {
+      "slug": "presentes-premium",
+      "nome": "Presentes premium",
+      "descricao": "As composições mais completas da casa, a partir de R$ 290.",
+      "foto": "/fotos/bolsa-elegancia-1.jpg",
+      "ativo": true
+    },
+    {
+      "slug": "datas-comemorativas",
+      "nome": "Datas comemorativas",
+      "descricao": "Coleções especiais criadas para cada data do calendário.",
+      "foto": "/fotos/mimo-ferrero-1.jpg",
+      "ativo": true
+    }
+  ]
+}

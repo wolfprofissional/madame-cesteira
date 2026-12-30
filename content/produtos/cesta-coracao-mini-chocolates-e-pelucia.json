@@ -1,0 +1,44 @@
+{
+  "id": "MC008",
+  "slug": "cesta-coracao-mini-chocolates-e-pelucia",
+  "nome": "Cesta Coração com Mini Chocolates e Pelúcia",
+  "ordem": 80,
+  "destaque": 0,
+  "categorias": [
+    "chocolates-e-guloseimas",
+    "presentes-romanticos"
+  ],
+  "ocasioes": [
+    "amor",
+    "surpresa",
+    "agradecimento"
+  ],
+  "preco": 99.9,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Bandeja em formato de coração com oito mini chocolates e um ursinho de pelúcia.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de coração em MDF P",
+    "8 mini chocolates",
+    "Ursinho de pelúcia"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/coracao-mini-chocolates-1.jpg",
+      "alt": "Bandeja de coração com ursinho e chocolates embalada em celofane com laço vermelho"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/chocolates-guloseimas/cesta-na-bandeja-coracao-mini-chocol-tydr"
+}

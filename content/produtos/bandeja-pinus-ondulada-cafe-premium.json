@@ -1,0 +1,58 @@
+{
+  "id": "MC003",
+  "slug": "bandeja-pinus-ondulada-cafe-premium",
+  "nome": "Bandeja Pinus Ondulada Café Premium",
+  "ordem": 30,
+  "destaque": 5,
+  "categorias": [
+    "cafe-da-manha-tarde",
+    "presentes-de-aniversario",
+    "presentes-premium"
+  ],
+  "ocasioes": [
+    "aniversario",
+    "agradecimento",
+    "conquistas"
+  ],
+  "preco": 294,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Bordas onduladas, xícara de chá com flores, bomboniere em vidro, bolo inglês e geleia St. Dalfour.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de madeira Pinus com bordas onduladas",
+    "Biscoitos sequilhos na bomboniere em vidro Hauskraft",
+    "Xícara de chá Hauskraft com flores permanentes decorativas",
+    "Bolo inglês",
+    "Achocolatado",
+    "Drip Coffee",
+    "Geleia St. Dalfour",
+    "Cream cheese Danubio",
+    "Mini chocolate",
+    "Fini Tubes",
+    "Waffle",
+    "Pão bisnaguinha",
+    "Magic Toast",
+    "Água de coco",
+    "Sachê de café solúvel",
+    "Sucrilhos"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/pinus-ondulada-1.jpg",
+      "alt": "Bandeja ondulada com flores cor-de-rosa, bolo inglês e laços pink"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/cafe-da-manha-tarde/bandeja-pinus-ondulada-cafe-premium-hxer"
+}

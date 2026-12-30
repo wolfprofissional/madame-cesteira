@@ -1,0 +1,46 @@
+{
+  "id": "MC022",
+  "slug": "natal-cristal-de-natal",
+  "nome": "Cristal de Natal",
+  "ordem": 220,
+  "destaque": 0,
+  "categorias": [
+    "datas-comemorativas"
+  ],
+  "ocasioes": [
+    "datas"
+  ],
+  "preco": 228,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Bandeja com visor em acrílico, caneca do Papai Noel, panetone e castanhas.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de madeira pinus com visor em acrílico e alça em couro",
+    "Caneca do Papai Noel",
+    "Esfera com mix de castanhas",
+    "Panetone embalado em tecido",
+    "Biscoito decorado Feliz Natal",
+    "Sachê de café Drip Coffee",
+    "Mini ramo de cerejeira",
+    "Cartão presente"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/natal-cristal-1.jpg",
+      "alt": "Bandeja com visor em acrílico, caneca do Papai Noel e panetone em tecido listrado"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "natal",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/especial-natal-2026/cesta-02-cristal-de-natal"
+}

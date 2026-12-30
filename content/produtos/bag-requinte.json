@@ -1,0 +1,48 @@
+{
+  "id": "MC016",
+  "slug": "bag-requinte",
+  "nome": "Bag Requinte",
+  "ordem": 160,
+  "destaque": 9,
+  "categorias": [
+    "drinks-e-petiscos"
+  ],
+  "ocasioes": [
+    "agradecimento",
+    "conquistas",
+    "corporativo"
+  ],
+  "preco": 179.9,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Sacola com alça em couro, flores desidratadas, mini Chandon e Ferrero Rocher.",
+  "descricao": "",
+  "itens": [
+    "Sacola com alça em couro marrom",
+    "Arranjo de flores desidratadas",
+    "Espumante Chandon 187ml",
+    "Caixa de Ferrero Rocher com 4 unidades"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/bag-requinte-1.jpg",
+      "alt": "Sacola transparente com alça de couro, Chandon, Ferrero Rocher e flores secas"
+    },
+    {
+      "arquivo": "/fotos/bag-requinte-2.jpg",
+      "alt": "Detalhe da sacola com mini Chandon, Ferrero Rocher e laço dourado"
+    }
+  ],
+  "embalagem": "Acompanha cartão presente com a sua mensagem.",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/bag-requinte-oqdg"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "MC010",
+  "slug": "cesta-cachepo-chocolates-e-pelucia",
+  "nome": "Cesta Cachepô com Chocolates e Pelúcia",
+  "ordem": 100,
+  "destaque": 0,
+  "categorias": [
+    "chocolates-e-guloseimas",
+    "presentes-romanticos",
+    "presentes-de-aniversario"
+  ],
+  "ocasioes": [
+    "amor",
+    "aniversario",
+    "surpresa"
+  ],
+  "preco": 154,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Cachepô com bombons Montevérgine, mini chocolates, balão de coração e ursinho de pelúcia.",
+  "descricao": "",
+  "itens": [
+    "Cachepô quadrado",
+    "Caixa de chocolate Montevérgine",
+    "6 mini chocolates",
+    "Mini balão de coração metalizado",
+    "Ursinho de pelúcia"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/cachepo-chocolates-1.jpg",
+      "alt": "Cachepô rosa com bombons, ursinho e balão de coração em jardim florido"
+    },
+    {
+      "arquivo": "/fotos/cachepo-chocolates-2.jpg",
+      "alt": "Cachepô rosa com laço vermelho, bombons de cereja e ursinho de pelúcia"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/chocolates-guloseimas/cesta-cachepo-com-chocolates-3nqx"
+}

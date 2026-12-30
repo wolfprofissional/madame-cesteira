@@ -1,0 +1,41 @@
+{
+  "id": "MC021",
+  "slug": "natal-caixa-feliz-natal",
+  "nome": "Caixa Feliz Natal",
+  "ordem": 210,
+  "destaque": 0,
+  "categorias": [
+    "datas-comemorativas"
+  ],
+  "ocasioes": [
+    "datas"
+  ],
+  "preco": 157,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Caneca Papai Noel decorada e mini panetone em caixinha.",
+  "descricao": "",
+  "itens": [
+    "Caixa 22x12cm com adesivo Feliz Natal",
+    "Caneca Papai Noel decorada",
+    "Mini panetone Bauducco em caixinha decorada"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/natal-caixa-1.jpg",
+      "alt": "Caixa Feliz Natal com caneca do Papai Noel e mini panetone"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "natal",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/especial-natal-2026/cesta-01-caixa-feliz-natal"
+}

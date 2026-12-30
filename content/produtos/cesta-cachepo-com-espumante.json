@@ -1,0 +1,45 @@
+{
+  "id": "MC019",
+  "slug": "cesta-cachepo-com-espumante",
+  "nome": "Cesta Cachepô com Espumante",
+  "ordem": 190,
+  "destaque": 0,
+  "categorias": [
+    "drinks-e-petiscos",
+    "presentes-de-aniversario"
+  ],
+  "ocasioes": [
+    "aniversario",
+    "conquistas"
+  ],
+  "preco": 198,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Espumante San Martin, taça, oito Ferrero Rocher e um balão estrela dourado.",
+  "descricao": "",
+  "itens": [
+    "Cachepô quadrado",
+    "Espumante San Martin",
+    "Taça para espumante",
+    "Caixa com 8 Ferrero Rocher",
+    "Balão estrela dourado"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/cachepo-espumante-1.jpg",
+      "alt": "Cachepô branco com espumante, Ferrero Rocher e balão estrela dourado"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": true,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/drinks-petiscos/cesta-cachepo-com-espumante"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "MC001",
+  "slug": "cesta-cafe-da-manha-bandeja-p",
+  "nome": "Cesta de Café da Manhã em Bandeja P",
+  "ordem": 10,
+  "destaque": 0,
+  "categorias": [
+    "cafe-da-manha-tarde",
+    "presentes-de-aniversario"
+  ],
+  "ocasioes": [
+    "aniversario",
+    "agradecimento",
+    "surpresa"
+  ],
+  "preco": 189,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Bandeja compacta de pinus com alças em couro, suco integral de uva, café, pães e chocolates.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de madeira Pinus P 21x21 com alças em couro",
+    "Suco integral de uva",
+    "Fatias de pão de forma",
+    "Sachê de cappuccino",
+    "Sachê de café solúvel",
+    "Barra de Bis Xtra",
+    "Chocolate Ferrero Rocher na caixeta em flor",
+    "Caixa de Polenguinho com 2",
+    "Mini chocolate",
+    "Pote com biscoitinhos",
+    "Torrada Magic Toast",
+    "Bolinho Bauducco"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/cafe-bandeja-p-1.jpg",
+      "alt": "Bandeja de pinus com suco de uva, café, Ferrero Rocher e laço preto e dourado"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "Na falta de um dos itens, haverá substituição por outro similar, de igual ou maior valor e qualidade, sem acréscimo para o cliente.",
+  "cartao": true,
+  "adicionais": [
+    "balao-dourado-gg",
+    "balao-vermelho-gg"
+  ],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/cafe-da-manha-tarde/cesta-de-cafe-da-manha-em-bandeja-p"
+}

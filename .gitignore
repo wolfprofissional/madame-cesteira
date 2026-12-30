@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+previa/saida
+public/fotos
+public/admin/decap-cms.js
+public/og/*
+!public/og/capa.jpg
+src/data
+tsconfig.tsbuildinfo
+next-env.d.ts
+PENDENCIAS.md

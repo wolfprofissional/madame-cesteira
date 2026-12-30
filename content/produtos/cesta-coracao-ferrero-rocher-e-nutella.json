@@ -1,0 +1,45 @@
+{
+  "id": "MC012",
+  "slug": "cesta-coracao-ferrero-rocher-e-nutella",
+  "nome": "Cesta Coração Ferrero Rocher e Nutella",
+  "ordem": 120,
+  "destaque": 0,
+  "categorias": [
+    "chocolates-e-guloseimas",
+    "presentes-romanticos"
+  ],
+  "ocasioes": [
+    "amor",
+    "surpresa",
+    "agradecimento"
+  ],
+  "preco": 128,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Bandeja de coração com Ferrero Rocher, Nutella e um ursinho de pelúcia.",
+  "descricao": "",
+  "itens": [
+    "Bandeja de coração em MDF P",
+    "3 chocolates Ferrero Rocher",
+    "Pote de Nutella 140g",
+    "Ursinho de pelúcia"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/coracao-nutella-1.jpg",
+      "alt": "Bandeja de coração com ursinho, Nutella e Ferrero Rocher e laço dourado"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/chocolates-guloseimas/cesta-na-bandeja-coracao-ferrero-roc"
+}

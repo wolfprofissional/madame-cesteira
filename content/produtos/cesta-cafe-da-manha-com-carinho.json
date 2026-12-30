@@ -1,0 +1,55 @@
+{
+  "id": "MC004",
+  "slug": "cesta-cafe-da-manha-com-carinho",
+  "nome": "Cesta Café da Manhã com Carinho",
+  "ordem": 40,
+  "destaque": 0,
+  "categorias": [
+    "cafe-da-manha-tarde",
+    "presentes-romanticos",
+    "presentes-premium"
+  ],
+  "ocasioes": [
+    "amor",
+    "agradecimento",
+    "aniversario"
+  ],
+  "preco": 327,
+  "ativo": true,
+  "disponivel": true,
+  "descricaoCurta": "Xícara em formato de coração, brownie, croissant e suco Sunny Days Rosé em bandeja de pinus.",
+  "descricao": "",
+  "itens": [
+    "Bandeja pinus com corações vazados nas laterais",
+    "Xícara em formato de coração com mini arranjo de flores permanentes",
+    "Bomboniere com sucrilhos",
+    "Geleia",
+    "Mini chocolate",
+    "Brownie na marmita",
+    "Pães de forma",
+    "Croissant",
+    "Sachês de cappuccino e café solúvel",
+    "Kit Kat",
+    "Biscoito sequilho e biscoito salgado",
+    "Maçã",
+    "Suco Sunny Days Rosé Integral"
+  ],
+  "fotos": [
+    {
+      "arquivo": "/fotos/com-carinho-1.jpg",
+      "alt": "Bandeja com a inscrição Com carinho, croissant, brownie e xícara de coração com rosa"
+    }
+  ],
+  "embalagem": "",
+  "observacao": "",
+  "cartao": true,
+  "adicionais": [],
+  "bebidaAlcoolica": false,
+  "campanha": "",
+  "entrega": "",
+  "seo": {
+    "titulo": "",
+    "descricao": ""
+  },
+  "fonte": "https://madame-cesteira-2.ola.click/cafe-da-manha-tarde/cesta-cafe-da-manha-com-carinho"
+}

@@ -1,0 +1,39 @@
+{
+  "itens": [
+    {
+      "slug": "aniversario",
+      "nome": "Aniversário",
+      "frase": "Para começar o dia dela ou dele em festa."
+    },
+    {
+      "slug": "amor",
+      "nome": "Amor e romance",
+      "frase": "Para dizer eu te amo com as mãos cheias."
+    },
+    {
+      "slug": "agradecimento",
+      "nome": "Agradecimento",
+      "frase": "Para quando só obrigado parece pouco."
+    },
+    {
+      "slug": "surpresa",
+      "nome": "Surpresa especial",
+      "frase": "Para chegar sem data e sem aviso."
+    },
+    {
+      "slug": "conquistas",
+      "nome": "Conquistas e celebrações",
+      "frase": "Para brindar o que deu certo."
+    },
+    {
+      "slug": "corporativo",
+      "nome": "Presentes corporativos",
+      "frase": "Para clientes, equipes e parceiros."
+    },
+    {
+      "slug": "datas",
+      "nome": "Datas comemorativas",
+      "frase": "Coleções sazonais, no tempo certo."
+    }
+  ]
+}
